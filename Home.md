@@ -8,8 +8,8 @@ Welcome to the chewing-CPP wiki!
 | 제 5장: Intro, 생성자와 함수의 오버로딩 | 21.03.04 |
 | 제 5장: 복사생성자와 소멸자, const,const,const! | 21.03.07 |
 | 제 5장: 내가 만들어보는 문자열 클래스 | 21.03.08, 21.03.09 |
-| 제 5장: 클래스의 explicit 과 mutable 키워드 | 
-| 제 6장 | |
+| 제 5장: 클래스의 explicit 과 mutable 키워드 | 21.03.21 |
+| 제 6장: Intro, MyString 의 == 연산자 오버로딩, 복소수 (Complex number) 클래스 만들기, 대입 연산자 함수, 잡다한 연산자들의 오버로딩 | 21.03.21 |
 | 제 7장 | |
 | 제 8장 | |
 | 제 9장 | |
